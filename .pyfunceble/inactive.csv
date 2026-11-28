@@ -1,6 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-smetrics.i22.nadro.mx,AVAILABILITY,domains.list,2026-11-26 19:56:20.872174+00:00
-smetrics.nadro.mx,AVAILABILITY,domains.list,2026-11-26 19:56:21.613564+00:00
 adb-analytics.live-now.com,AVAILABILITY,domains.list,2026-11-27 19:42:05.913124+00:00
 adbsmetrics.koreanair.com,AVAILABILITY,domains.list,2026-11-27 19:42:06.157265+00:00
 analytics.sixt.es,AVAILABILITY,domains.list,2026-11-27 19:42:06.806357+00:00
@@ -57,3 +55,5 @@ analytics.cibcrepitpournosheros.com,AVAILABILITY,domains.list,2026-11-27 19:44:2
 adbsmetrics.kiavirtualexperience.com,AVAILABILITY,domains.list,2026-11-27 19:44:25.295979+00:00
 adbmetrics.canal-literatura.com,AVAILABILITY,domains.list,2026-11-27 19:44:25.730466+00:00
 analytics.tnt.africa,AVAILABILITY,domains.list,2026-11-27 19:44:38.782821+00:00
+smetrics.i22.nadro.mx,AVAILABILITY,domains.list,2026-11-28 18:43:19.095930+00:00
+smetrics.nadro.mx,AVAILABILITY,domains.list,2026-11-28 18:43:19.997125+00:00
