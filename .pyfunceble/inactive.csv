@@ -1,5 +1,4 @@
 idna_subject,checker_type,destination,tested_at
-smetrics.fpl.com,AVAILABILITY,domains.list,2026-12-24 15:02:39.699323+00:00
 adb-analytics.live-now.com,AVAILABILITY,domains.list,2026-12-25 11:37:55.554047+00:00
 adbsmetrics.koreanair.com,AVAILABILITY,domains.list,2026-12-25 11:37:55.959723+00:00
 analytics.sixt.es,AVAILABILITY,domains.list,2026-12-25 11:37:56.371320+00:00
@@ -58,3 +57,4 @@ adbmetrics.canal-literatura.com,AVAILABILITY,domains.list,2026-12-25 11:40:41.47
 analytics.tnt.africa,AVAILABILITY,domains.list,2026-12-25 11:40:57.045863+00:00
 smetrics.i22.nadro.mx,AVAILABILITY,domains.list,2026-12-25 11:40:58.409633+00:00
 smetrics.nadro.mx,AVAILABILITY,domains.list,2026-12-25 11:40:59.142227+00:00
+smetrics.fpl.com,AVAILABILITY,domains.list,2026-12-26 11:08:55.474896+00:00
