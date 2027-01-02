@@ -1,19 +1,19 @@
 {
     "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2027-01-01T17:09:59.233373",
-    "end_epoch": 1798823399.233373,
+    "end_datetime": "2027-01-02T15:42:32.865303",
+    "end_epoch": 1798904552.865303,
     "issue_link": "https://github.com/FadeMind/hosts.extras/issues/new",
     "link": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.2o7Net/hosts",
     "name": "2o7.net",
-    "previous_end_datetime": "2026-12-31T16:42:04.446275",
-    "previous_end_epoch": 1798735324.446275,
-    "previous_start_datetime": "2026-12-31T16:33:19.695253",
-    "previous_start_epoch": 1798734799.695253,
+    "previous_end_datetime": "2027-01-01T17:09:59.233373",
+    "previous_end_epoch": 1798823399.233373,
+    "previous_start_datetime": "2027-01-01T16:50:21.162471",
+    "previous_start_epoch": 1798822221.162471,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.2o7Net/hosts",
-    "start_datetime": "2027-01-01T16:50:21.162471",
-    "start_epoch": 1798822221.162471
+    "start_datetime": "2027-01-02T15:33:24.129474",
+    "start_epoch": 1798904004.129474
 }
